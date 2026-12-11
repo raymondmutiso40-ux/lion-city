@@ -136,3 +136,44 @@
   .character-float-page{right:-30px;width:120px;height:70%;opacity:.09}
   .character-float-footer{right:-10px;width:110px;height:130px;opacity:.1}
 }
+
+
+/* Final vertical-space cut: compact section heights and remove oversized gaps. */
+.hero{min-height:590px;padding-top:68px;padding-bottom:58px}
+.manifesto.section-pad{padding-top:66px;padding-bottom:66px}
+.manifesto h2{margin-top:26px}
+.manifesto-content{gap:48px}
+.featured.section-pad{padding-top:34px;padding-bottom:42px;min-height:0}
+.featured .section-head{margin-bottom:18px}
+.featured .section-head h2{margin-top:12px}
+.featured .art-grid{gap:18px}
+.featured .art-image{height:225px}
+.featured .art-meta{padding-top:11px}
+.sell-banner{min-height:360px;padding:55px 38vw 55px 9vw}
+.sell-banner h2{font-size:clamp(58px,7vw,92px);margin:18px 0 12px}
+.sell-banner p{margin-bottom:14px}
+.character-float-sell{height:100%}
+.footer{padding-top:36px}
+.footer-top{padding-bottom:28px}
+@media(max-width:900px){
+ .hero{min-height:540px;padding-top:55px;padding-bottom:50px}
+ .manifesto.section-pad{padding-top:52px;padding-bottom:52px}
+ .featured.section-pad{padding-top:30px;padding-bottom:35px}
+ .featured .art-image{height:205px}
+ .sell-banner{min-height:330px;padding:48px 34vw 48px 6vw}
+ .sell-banner h2{font-size:clamp(55px,8vw,78px)}
+}
+@media(max-width:650px){
+ .hero{min-height:0;padding-top:48px;padding-bottom:62px;gap:22px}
+ .manifesto.section-pad{padding-top:44px;padding-bottom:44px}
+ .manifesto h2{margin-top:24px}
+ .featured.section-pad{padding-top:26px;padding-bottom:30px}
+ .featured .section-head{margin-bottom:15px}
+ .featured .art-grid{gap:18px}
+ .featured .art-image{height:245px}
+ .sell-banner{padding:48px 6vw 205px;min-height:0}
+ .sell-banner h2{font-size:clamp(54px,15vw,72px);margin:16px 0 10px}
+ .sell-banner p{max-width:310px;font-size:12px}
+ .footer{padding-top:30px}
+ .footer-top{padding-bottom:22px}
+}
