@@ -27,3 +27,24 @@
  .character-float-featured{right:-20px;width:105px;height:210px;opacity:.09}
  .character-float-sell{right:-20px;width:155px;height:75%;opacity:.22}
 }
+
+
+/* Layout refinement: move the hero character left and tighten the featured section. */
+.character-float-hero{left:0;right:auto;width:clamp(130px,17vw,225px);height:76%;opacity:.18;mix-blend-mode:screen}
+.featured.section-pad{padding-top:72px;padding-bottom:78px}
+.featured .section-head{margin-bottom:28px}
+.featured .section-head h2{margin-top:18px}
+.featured .art-grid{gap:22px}
+.featured .art-image{height:290px}
+@media(max-width:900px){
+ .character-float-hero{left:-12px;right:auto;width:145px;opacity:.13}
+ .featured.section-pad{padding-top:58px;padding-bottom:65px}
+ .featured .art-image{height:260px}
+}
+@media(max-width:650px){
+ .character-float-hero{left:-18px;right:auto;width:112px;height:46%;opacity:.11}
+ .featured.section-pad{padding-top:48px;padding-bottom:55px}
+ .featured .section-head{margin-bottom:20px}
+ .featured .art-grid{gap:24px}
+ .featured .art-image{height:290px}
+}
