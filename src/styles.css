@@ -48,3 +48,91 @@
  .featured .art-grid{gap:24px}
  .featured .art-image{height:290px}
 }
+
+
+/* A more deliberate visual composition for the open gold call-to-action area. */
+.sell-banner{
+  min-height:520px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  padding:105px 42vw 105px 9vw;
+  background:
+    radial-gradient(circle at 78% 48%,rgba(255,255,255,.22),transparent 24%),
+    linear-gradient(115deg,#e8b93f 0%,#edc34e 55%,#d9a52d 100%);
+}
+.sell-banner::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:.22;
+  background-image:linear-gradient(rgba(20,17,10,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(20,17,10,.16) 1px,transparent 1px);
+  background-size:42px 42px;
+  mask-image:linear-gradient(90deg,black,transparent 90%);
+}
+.sell-banner::after{
+  content:'L//C';
+  position:absolute;
+  right:8%;
+  top:50%;
+  transform:translateY(-50%) rotate(-9deg);
+  color:transparent;
+  -webkit-text-stroke:1px rgba(20,17,10,.18);
+  font:900 clamp(130px,22vw,330px)/.8 'Barlow Condensed';
+  letter-spacing:-.08em;
+  pointer-events:none;
+}
+.sell-banner .section-kicker,.sell-banner h2,.sell-banner p,.sell-banner .btn-primary{z-index:2}
+.sell-banner h2{font-size:clamp(65px,8vw,112px);max-width:700px}
+.sell-banner p{max-width:360px}
+.character-float-sell{
+  right:5%;
+  width:clamp(220px,31vw,430px);
+  height:100%;
+  opacity:.78;
+  mix-blend-mode:multiply;
+  z-index:1;
+}
+.character-float-sell img{
+  object-position:center bottom;
+  filter:drop-shadow(0 8px 22px rgba(30,20,5,.18)) contrast(1.08);
+}
+.sell-paint{right:32%;top:10%;font-size:190px;opacity:.2}
+.page-intro{position:relative;isolation:isolate;overflow:hidden}
+.page-intro>*:not(.character-float){position:relative;z-index:1}
+.character-float-page{
+  right:0;
+  top:-20px;
+  width:clamp(125px,19vw,250px);
+  height:calc(100% + 30px);
+  opacity:.16;
+  mix-blend-mode:screen;
+}
+.character-float-page img{object-position:center bottom}
+.footer{position:relative;isolation:isolate;overflow:hidden}
+.footer>*:not(.character-float){position:relative;z-index:1}
+.character-float-footer{
+  right:8%;
+  bottom:0;
+  width:clamp(110px,15vw,190px);
+  height:190px;
+  opacity:.16;
+  mix-blend-mode:screen;
+}
+@media(max-width:900px){
+  .sell-banner{padding:85px 34vw 85px 6vw;min-height:460px}
+  .character-float-sell{right:0;width:34vw;opacity:.55}
+  .sell-banner::after{right:2%;font-size:25vw}
+  .character-float-page{right:-18px;width:150px;opacity:.11}
+}
+@media(max-width:650px){
+  .sell-banner{padding:72px 6vw 245px;min-height:0}
+  .sell-banner h2{font-size:clamp(62px,17vw,82px)}
+  .character-float-sell{right:-12px;bottom:0;width:190px;height:245px;opacity:.45}
+  .sell-banner::after{right:-8%;top:auto;bottom:5px;transform:none;font-size:45vw}
+  .sell-paint{right:8%;top:25%;font-size:120px}
+  .character-float-page{right:-30px;width:120px;height:70%;opacity:.09}
+  .character-float-footer{right:-10px;width:110px;height:130px;opacity:.1}
+}
