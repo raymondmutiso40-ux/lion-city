@@ -177,3 +177,17 @@
  .footer{padding-top:30px}
  .footer-top{padding-bottom:22px}
 }
+
+/* Unique decorative character art for each inner page. */
+.page-intro{min-height:330px;padding-right:clamp(180px,25vw,330px)}
+.character-float-page{right:0;top:-8px;width:clamp(165px,22vw,290px);height:calc(100% + 8px);opacity:.76;mix-blend-mode:screen;z-index:0}
+.character-float-page img{object-fit:contain;object-position:center bottom;filter:drop-shadow(0 0 24px rgba(43,216,231,.22))}
+.character-float-discover{right:1%;width:clamp(170px,22vw,285px);opacity:.76}
+.character-float-market{right:2%;width:clamp(175px,23vw,300px);opacity:.68;mix-blend-mode:screen}
+.character-float-market img{filter:drop-shadow(0 0 25px rgba(233,187,66,.2))}
+.character-float-artists{right:2%;width:clamp(160px,21vw,270px);opacity:.7}
+.detail-page{position:relative;isolation:isolate;overflow:hidden}
+.character-float-detail{right:1%;top:20px;width:clamp(115px,16vw,205px);height:300px;opacity:.12;mix-blend-mode:screen}
+.detail-page>.back-link,.detail-layout{position:relative;z-index:1}
+@media(max-width:900px){.page-intro{min-height:280px;padding-right:190px}.character-float-page{right:-12px;width:205px;opacity:.58}.character-float-detail{right:-20px;width:145px;opacity:.1}}
+@media(max-width:650px){.page-intro{min-height:250px;padding-right:0;padding-bottom:110px}.character-float-page{right:-10px;top:auto;bottom:0;width:150px;height:175px;opacity:.48}.character-float-detail{right:-24px;top:20px;width:105px;height:180px;opacity:.09}}
