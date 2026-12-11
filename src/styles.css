@@ -5,22 +5,25 @@
 
 .demo-access{background:rgba(43,216,231,.08);border:1px solid var(--cyan);color:var(--cyan);padding:12px 16px;text-transform:uppercase;font-size:10px;font-weight:900;letter-spacing:1px}.demo-access:hover{background:var(--cyan);color:#071014}.demo-status{font:9px 'DM Mono';letter-spacing:1px;color:var(--cyan);white-space:nowrap}.demo-choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0 8px}.demo-choice{min-height:185px;position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:12px;text-align:left;padding:18px;background:#090c15;border:1px solid rgba(43,216,231,.3);transition:.2s}.demo-choice:hover{border-color:var(--gold);transform:translateY(-3px)}.demo-choice>span{font:9px 'DM Mono';color:var(--gold);letter-spacing:1px}.demo-choice strong{font:700 23px 'Barlow Condensed';text-transform:uppercase}.demo-choice small{font-size:10px;line-height:1.6;color:#aaa}.demo-choice svg{position:absolute;right:15px;top:15px;color:var(--cyan)}@media(max-width:650px){.demo-access{padding:9px 10px;font-size:8px}.demo-status{display:none}.demo-choices{grid-template-columns:1fr}.demo-choice{min-height:145px}}
 
-/* Cyberpunk: Edgerunners fan tribute */
-.edgerunners{background:radial-gradient(ellipse at 50% 45%,rgba(43,216,231,.09),transparent 65%),#090b13;position:relative;overflow:hidden}
-.edgerunners .section-head{margin-bottom:20px}
-.edgerunners .section-head h2 span{color:var(--pink)}
-.edgerunners-source{color:var(--cyan);text-decoration:none}
-.edgerunners-intro{max-width:560px;color:#aaa9b3;font-size:13px;line-height:1.8;margin:0 0 35px}
-.edgerunners-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.edge-character{display:block;min-width:0;text-decoration:none;color:#f3f0e9;background:linear-gradient(180deg,#121725,#090b13);border:1px solid rgba(43,216,231,.2);padding:14px;transition:transform .25s,border-color .25s;overflow:hidden}
-.edge-character:hover{transform:translateY(-7px);border-color:var(--pink)}
-.edge-character-art{height:290px;display:flex;align-items:flex-end;justify-content:center;background:radial-gradient(ellipse at 50% 70%,rgba(255,40,127,.17),transparent 65%),linear-gradient(145deg,rgba(43,216,231,.08),rgba(8,10,18,.2));overflow:hidden}
-.edge-character-art img{height:100%;max-width:100%;object-fit:contain;object-position:center bottom;transition:transform .35s;filter:drop-shadow(0 0 14px rgba(43,216,231,.12))}
-.edge-character:hover .edge-character-art img{transform:scale(1.05)}
-.edge-character>span{display:block;color:var(--cyan);font:9px 'DM Mono';letter-spacing:1px;margin:17px 0 8px}
-.edge-character h3{font:800 28px/.95 'Barlow Condensed';margin:0 0 8px}
-.edge-character h3 em{font-style:normal;color:var(--gold)}
-.edge-character p{font-size:10px;line-height:1.6;color:#a6a6b2;margin:0 0 5px}
-.edgerunners-credit{margin-top:25px;color:#666a78;font:9px/1.6 'DM Mono';letter-spacing:.3px}
-@media(max-width:900px){.edgerunners-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.edge-character-art{height:300px}}
-@media(max-width:650px){.edgerunners-grid{gap:10px}.edge-character{padding:9px}.edge-character-art{height:210px}.edge-character h3{font-size:23px}.edge-character>span{font-size:8px}.edgerunners .section-head{align-items:flex-end}}
+
+/* Character artwork is purely decorative; it never participates in navigation or app features. */
+.character-float{position:absolute;pointer-events:none;user-select:none;z-index:0;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.character-float img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 0 22px rgba(43,216,231,.2));}
+.hero,.manifesto,.featured,.sell-banner{isolation:isolate}
+.character-float-hero{right:0;bottom:0;width:clamp(125px,18vw,245px);height:72%;opacity:.2;mix-blend-mode:screen}
+.character-float-manifesto{right:1.5%;bottom:0;width:clamp(120px,17vw,230px);height:82%;opacity:.16;mix-blend-mode:multiply}
+.character-float-featured{right:2%;top:0;width:clamp(110px,15vw,205px);height:310px;opacity:.16;mix-blend-mode:screen}
+.character-float-sell{right:7%;bottom:0;width:clamp(160px,24vw,320px);height:94%;opacity:.58;mix-blend-mode:multiply}
+.hero-copy,.hero-art,.manifesto-content,.section-head,.art-grid,.sell-banner>*:not(.character-float){position:relative;z-index:1}
+@media(max-width:900px){
+ .character-float-hero{width:150px;opacity:.14}
+ .character-float-manifesto{right:-12px;width:145px;opacity:.1}
+ .character-float-featured{width:125px;opacity:.1}
+ .character-float-sell{right:0;width:210px;opacity:.32}
+}
+@media(max-width:650px){
+ .character-float-hero{right:-22px;width:115px;height:48%;opacity:.12}
+ .character-float-manifesto{display:none}
+ .character-float-featured{right:-20px;width:105px;height:210px;opacity:.09}
+ .character-float-sell{right:-20px;width:155px;height:75%;opacity:.22}
+}
