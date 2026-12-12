@@ -191,3 +191,51 @@
 .detail-page>.back-link,.detail-layout{position:relative;z-index:1}
 @media(max-width:900px){.page-intro{min-height:280px;padding-right:190px}.character-float-page{right:-12px;width:205px;opacity:.58}.character-float-detail{right:-20px;width:145px;opacity:.1}}
 @media(max-width:650px){.page-intro{min-height:250px;padding-right:0;padding-bottom:110px}.character-float-page{right:-10px;top:auto;bottom:0;width:150px;height:175px;opacity:.48}.character-float-detail{right:-24px;top:20px;width:105px;height:180px;opacity:.09}}
+
+
+/* Editorial campaign-board treatment for individual artwork case studies. */
+.editorial-board{background:#07090b;padding-top:28px}
+.editorial-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px 5vw;align-items:start;position:relative}
+.editorial-title{grid-column:1/-1;padding:24px 0 8px;border-bottom:1px solid rgba(255,255,255,.25)}
+.editorial-title h1{font:900 clamp(58px,9vw,118px)/.82 'Barlow Condensed';letter-spacing:-.035em;text-transform:uppercase;margin:22px 0}
+.editorial-main-image{margin:0;grid-column:2;grid-row:2;position:relative}
+.editorial-main-image img{display:block;width:100%;max-height:690px;object-fit:cover}
+.editorial-main-image figcaption{font:9px 'DM Mono';letter-spacing:1.5px;color:#a7a7a7;padding-top:10px}
+.editorial-intro{grid-column:1;grid-row:2;display:grid;align-content:space-between;gap:34px;position:relative}
+.editorial-copy-block{position:relative;min-height:210px;padding:8px 90px 25px 0;border-bottom:1px solid rgba(255,255,255,.24);overflow:hidden}
+.editorial-copy-block h3,.editorial-step h3{font:800 13px 'Barlow Condensed';letter-spacing:.08em;color:#f2c64d;margin:0 0 12px;text-transform:uppercase}
+.editorial-copy-block p,.editorial-step p,.editorial-impact-note p{font-size:13px;line-height:1.65;color:#d0cfd0;max-width:440px}
+.editorial-character{right:0;bottom:0;width:100px;height:170px;opacity:.48;mix-blend-mode:screen}
+.editorial-character img{object-fit:contain;object-position:center bottom}
+.editorial-lucy{width:86px;height:150px;opacity:.42}
+.editorial-section{position:relative;isolation:isolate;overflow:hidden;border-top:1px solid rgba(255,255,255,.28);margin-top:70px;padding:40px 0}
+.editorial-section-heading>span,.editorial-overline{font:10px 'DM Mono';letter-spacing:1.6px;color:#f2c64d}
+.editorial-section-heading h2,.editorial-impact h2{font:900 clamp(42px,6vw,78px)/.88 'Barlow Condensed';margin:20px 0 32px;text-transform:uppercase}
+.editorial-timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;position:relative;z-index:1;padding-right:130px}
+.editorial-step{border-top:2px solid #f2c64d;padding-top:12px}
+.editorial-step-number{font:italic 38px 'Barlow Condensed';color:#f2c64d;margin-bottom:18px}
+.editorial-step p{font-size:12px}
+.editorial-david{right:0;bottom:0;width:150px;height:260px;opacity:.26}
+.editorial-impact{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center;min-height:310px}
+.editorial-credit{font-size:14px;line-height:1.9;color:#ddd}
+.editorial-impact-note{position:relative;min-height:190px;padding:20px 125px 20px 0;overflow:hidden}
+.editorial-maine{width:125px;height:210px;opacity:.35}
+.editorial-collect{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:28px 0 12px;border-top:1px solid rgba(255,255,255,.28)}
+.editorial-collect h2{font:800 34px 'Barlow Condensed';text-transform:uppercase;margin:12px 0}
+.editorial-collect strong{display:block;color:#f2c64d;font-size:23px}
+.editorial-collect small{display:block;color:#85858b;font-size:10px;margin-top:6px}
+.editorial-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){
+ .editorial-hero{grid-template-columns:1fr;gap:24px}
+ .editorial-title,.editorial-main-image,.editorial-intro{grid-column:1;grid-row:auto}
+ .editorial-main-image{order:1}.editorial-intro{order:2;gap:20px}
+ .editorial-copy-block{min-height:150px;padding-right:75px}
+ .editorial-character{width:76px;height:135px}
+ .editorial-section{margin-top:42px;padding:28px 0}
+ .editorial-timeline{grid-template-columns:1fr;padding-right:80px;gap:16px}
+ .editorial-david{width:100px;height:190px}
+ .editorial-impact{grid-template-columns:1fr;gap:20px}
+ .editorial-impact-note{padding-right:90px}
+ .editorial-maine{width:90px;height:165px}
+ .editorial-collect{align-items:flex-start;flex-direction:column}
+}
